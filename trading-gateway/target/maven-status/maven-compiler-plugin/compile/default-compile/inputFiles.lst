@@ -1,0 +1,10 @@
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/src/main/java/com/example/trading/TradingGatewayApplication.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/src/main/java/com/example/trading/config/GrpcClientConfig.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/src/main/java/com/example/trading/controller/MarketStreamController.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/src/main/java/com/example/trading/service/TradeEventBroadcaster.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/target/generated-sources/protobuf/grpc-java/com/example/marketdata/grpc/MarketDataServiceGrpc.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/target/generated-sources/protobuf/java/com/example/marketdata/grpc/MarketDataProto.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/target/generated-sources/protobuf/java/com/example/marketdata/grpc/MarketRequest.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/target/generated-sources/protobuf/java/com/example/marketdata/grpc/MarketRequestOrBuilder.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/target/generated-sources/protobuf/java/com/example/marketdata/grpc/MarketUpdate.java
+/Users/omeryildiz/Desktop/crypto-trader/trading-gateway/target/generated-sources/protobuf/java/com/example/marketdata/grpc/MarketUpdateOrBuilder.java
