@@ -9,8 +9,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class GrpcClientConfig {
 
-    // TODO: Configuration properties for host/port
-    private static final String MARKET_DATA_HOST = "localhost";
+    private static final String MARKET_DATA_HOST = "127.0.0.1";
     private static final int MARKET_DATA_PORT = 9090; // Default gRPC port
 
     @Bean
